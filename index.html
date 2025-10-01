@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Projeto - Html/Css/Js -Mario e Luigi</title>
+  </head>
+
+  <body>
+    <div class="header">
+      <img src="img/logoIconmario.png" alt="logo do mario" />
+      <a href="">Home</a>
+      <a href="">Nossos Serviços</a>
+      <a href="">Fale Conosco</a>
+    </div>
+
+    <div class="caixa-video-mario">
+      <video src="video.mp4" type="video.mp4" autoplay muted loop></video>
+
+      <div class="caixa-mascara-video"></div>
+    </div>
+
+    <div class="caixa-principal">
+      <img class="logo-mario" src="img/logo.png" alt="Imagem do logo Mario" />
+      <p>Encanadores Mario & Luigi - Resolvendo Seus Problemas Com Estilo!</p>
+      <p>
+        Você já se encontrou em uma situação de emergência com encanamento?
+        Vazamentos inesperados, canos entupidos ou torneiras que não param de
+        pingar? Não se preocupe, porque estamos aqui para salvar o dia!
+        Apresentamos a vocês os encanadores mais famosos do Reino dos Cogumelos
+        - Mario e Luigi!
+      </p>
+      <button id="btn-caixa-principal" onclick="mostrarForm()">Fale Conosco</button>
+    </div>
+
+    <img class="imagem-marioLuigi" src="img/mario.png" alt="Mario e Luigi" />
+
+    <div class="mascara-form" onclick="esconderForm()"></div>
+
+    <!-- <form
+      class="fale-conosco"
+      action="https://formsubmit.co/leandrodsilsantos@gmail.com"
+      method="POST"
+    > -->
+    <form
+      class="fale-conosco"
+      onsubmit="enviarForm(event)"
+      action="https://formcarry.com/s/ou82wfkfstB"
+      method="POST"
+      enctype="multipart/form-data"
+    >
+      <input type="text" placeholder="Nome" name="nome" />
+      <input type="tel" placeholder="Telefone" name="telefone" />
+      <textarea
+        name="mensagem-info-serviço"
+        placeholder="Digite sua mensagem"
+      ></textarea>
+
+      <button id="mensagemStatus" type="submit" onclick="enviarForm()">
+        Enviar Formulário
+      </button>
+    </form>
+    <div class="alert-mensagemStatus">ALERT</div>
+
+    <a
+      class="link-whatsapp"
+      href="https://wa.me/5513981587198?text=Ol%C3%A1%2C%20M%C3%A1rio%20preciso%20do%20seus%20servi%C3%A7os!"
+    >
+      <img src="img/whats.png" alt="Link whatsapp" />
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
